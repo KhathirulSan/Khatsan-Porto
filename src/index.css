@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 224 71.4% 4.1%;
+  --muted: 220 14.3% 95.9%;
+  --muted-foreground: 220 8.9% 46.1%;
+  --card: 0 0% 100%;
+  --border: 220 13% 91%;
+  --primary: 242 90% 60%;              /* ungu/indigo modern */
+  --primary-foreground: 0 0% 100%;
+}
+
+.dark {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+  --muted: 217.2 32.6% 17.5%;
+  --muted-foreground: 215 20.2% 65.1%;
+  --card: 222.2 44% 7%;
+  --border: 217.2 32.6% 17.5%;
+  --primary: 242 90% 70%;              /* sedikit lebih terang di dark mode */
+  --primary-foreground: 222.2 84% 4.9%;
+}
+
+/* (opsional) sentuhan kecil */
+html, body { height: 100%; }
+body { background-color: hsl(var(--background)); color: hsl(var(--foreground)); }
